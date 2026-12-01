@@ -13,7 +13,7 @@
         function cekLogin() {
             if (!sessionStorage.getItem('login')) {
                 sessionStorage.setItem('msg', 'Silahkan login terlebih dahulu!');
-                location.replace('index.html');
+                location.replace('index.php');
             }
         }
         cekLogin();
@@ -484,7 +484,7 @@
         document.getElementById('logoutBtn').addEventListener('click', function () {
             sessionStorage.removeItem('login');
             sessionStorage.setItem('msg', 'Silahkan login terlebih dahulu!');
-            location.replace('index.html');
+            location.replace('index.php');
         });
     </script>
 </body>
